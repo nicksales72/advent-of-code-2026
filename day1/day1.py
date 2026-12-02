@@ -8,7 +8,7 @@ def id_dict(input):
 
 def id_prod(ids, maximum=True):
     prod = 1
-    for i in range(3):
+    for _ in range(3):
         eye_dee = max(ids, key=ids.get) if maximum else min(ids, key=ids.get)
         prod *= eye_dee
         ids.pop(eye_dee) 
